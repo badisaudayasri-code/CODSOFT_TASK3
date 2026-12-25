@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply for Job</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Job Application</h1>
+</header>
+
+<div class="container form-container">
+    <h2>Apply for {{ job.title }}</h2>
+    <p>{{ job.company }} - {{ job.location }}</p>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST">
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Resume Link (Optional)</label>
+        <input type="url" name="resume" placeholder="Enter your resume URL">
+
+        <button type="submit">Submit Application</button>
+    </form>
+
+    <a href="{{ url_for('home') }}">Back to Home</a>
+</div>
+
+</body>
+</html>

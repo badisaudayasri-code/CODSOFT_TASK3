@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f5fa;
+    color: #333;
+}
+
+header {
+    background: #183b70;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #183b70;
+}
+
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+.search-form input {
+    margin: 0;
+}
+
+button, .btn {
+    background: #2463a6;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .btn:hover {
+    background: #123c70;
+}
+
+.job-card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.job-card h3 {
+    color: #183b70;
+    margin-bottom: 12px;
+}
+
+.job-card p {
+    margin-bottom: 9px;
+}
+
+.apply-btn {
+    background: #15945c;
+}
+
+.apply-btn:hover {
+    background: #087442;
+}
+
+.details, .form-container, .success {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.details p {
+    margin: 15px 0;
+}
+
+.form-container form {
+    margin: 20px 0;
+}
+
+.form-container label {
+    display: block;
+    font-weight: bold;
+}
+
+.form-container button {
+    margin-top: 10px;
+}
+
+.error {
+    color: red;
+    margin: 10px 0;
+}
+
+.success {
+    text-align: center;
+}
+
+.success p {
+    margin: 18px 0;
+}
+
+footer {
+    background: #183b70;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+    .job-card .btn {
+        margin-top: 8px;
+    }
+}

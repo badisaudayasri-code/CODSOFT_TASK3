@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Details</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Job Details</h1>
+</header>
+
+<div class="container details">
+    <h2>{{ job.title }}</h2>
+
+    <p><strong>Company:</strong> {{ job.company }}</p>
+    <p><strong>Location:</strong> {{ job.location }}</p>
+    <p><strong>Salary:</strong> {{ job.salary }}</p>
+
+    <h3>Job Description</h3>
+    <p>{{ job.description }}</p>
+
+    <a href="{{ url_for('apply', job_id=job.id) }}"
+       class="btn apply-btn">Apply Now</a>
+
+    <a href="{{ url_for('home') }}" class="btn">Back to Home</a>
+</div>
+
+</body>
+</html>
